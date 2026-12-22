@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4fa">
+  <title>FMGE · Video Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="library.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <div class="login-card" id="login-card">
+      <div class="login-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 4-3.1 15.1c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1L17.4 6c.4-.4-.1-.6-.6-.2L6.3 12.6l-4.8-1.5c-1-.3-1-1 .2-1.5L20 3c.9-.3 1.7.2 1 1Z"/></svg></div>
+      <p class="eyebrow">FMGE</p>
+      <h1 id="login-title">Unlock your FMGE library</h1>
+      <p class="login-copy" id="login-copy">Enter the license key issued for your FMGE account.</p>
+      <form id="login-form">
+        <label class="field-label" for="phone">CGAuth license key</label>
+        <div class="phone-field"><input class="login-input" id="phone" name="licenseKey" type="password" inputmode="text" autocomplete="off" required></div>
+        <button class="login-submit" id="submit" type="submit">Verify license <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="login-notice">Your license key is verified securely by CGAuth.</p>
+      <p class="login-error" id="login-error" role="status" hidden></p>
+      <p class="login-footer">LICENSE VERIFIED BY CGAUTH · FMGE VIDEO LIBRARY</p>
+    </div>
+    <section class="library-card" id="library-card" hidden aria-live="polite">
+      <header class="library-header"><a class="academy-brand" href="#" aria-label="FMGE library"><span class="brand-symbol">F</span><span><b>FMGE</b><small>VIDEO LIBRARY</small></span></a><div class="library-header-actions"><span class="secure-label"><i></i> YOUR LEARNING LIBRARY</span><button class="library-refresh" id="refresh-library" type="button" title="Refresh library">↻ <span>Refresh</span></button><button class="library-refresh" id="logout" type="button">Sign out</button></div></header>
+      <section class="library-hero"><div class="hero-copy"><p class="eyebrow">YOUR CLINICAL LEARNING SPACE</p><h1>Learn medicine.<br><em>One lesson at a time.</em></h1><p>Focused video lessons to help you build knowledge, topic by topic.</p><div class="library-stats"><span><b id="lesson-count">0</b> lessons</span></div></div><div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-play">▶</div><span class="art-cross">+</span><span class="art-dot dot-a"></span><span class="art-dot dot-b"></span></div></section>
+      <div class="library-workspace"><aside class="subject-sidebar"><div class="sidebar-heading"><p class="eyebrow">BROWSE BY SUBJECT</p><h2>Subjects <span id="topic-count">19</span></h2></div><nav class="topic-list" id="topic-list" aria-label="Browse video lessons by subject"></nav></aside><div class="library-main"><section class="library-controls"><div class="control-heading"><div><p class="eyebrow">FMGE · VIDEO LIBRARY</p><h2 id="current-subject-title">Explore your lessons</h2></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="library-search" type="search" placeholder="Search lessons or topics" autocomplete="off"></label></div></section><section class="lesson-section"><div class="lesson-heading"><div><h2>Video lessons</h2><p id="lesson-subtitle">Choose a lesson to begin</p></div><span class="lesson-total" id="lesson-total">0 VIDEOS</span></div><div class="lesson-grid" id="lesson-grid"><div class="library-loading"><span class="loading-spinner"></span>Loading your library…</div></div></section></div></div>
+      <p class="login-error library-error" id="library-error" role="status" hidden></p>
+      <footer class="library-footer"><span>FMGE</span><span>STUDY WITH PURPOSE <b>✳</b></span></footer>
+    </section>
+  </main>
+  <div class="player-overlay" id="player-overlay" hidden><section class="player-dialog" role="dialog" aria-modal="true" aria-labelledby="player-title"><header><div><p class="eyebrow">NOW PLAYING</p><h2 id="player-title">Lesson video</h2></div><button type="button" id="player-close" class="player-close" aria-label="Close player">×</button></header><div class="player-host" id="player-host"></div><p class="player-note">For the best experience, keep this window open while your lesson loads.</p></section></div>
+  <script src="config.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
+

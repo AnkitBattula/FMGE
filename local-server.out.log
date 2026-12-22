@@ -1,0 +1,139 @@
+FMGE Telegram API listening on port 3000 (boot 1d4bd262214f4fd77fad90dd, persistence: key-value=false postgres=false)
+[persist] No saved Telegram session found; a fresh sign-in may be required.
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=1015808- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=5767168- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=3637248- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=6291456- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8355840- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=12582912- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=31162368- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=32178176- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=47579136- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=84082688- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=126517248- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=160301056- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=173867008- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=33193984- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=308117504- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=336822272- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9011200- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13303808- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=107380736- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=160759808- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=271024128- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=271745024- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=326270976- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=327024640- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9011200- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13631488- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=14057472- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=43876352- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=199360512- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=200015872- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+TDLib authorization state: authorizationStateClosing
+TDLib authorization state: authorizationStateClosed
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+Video prefetch queued for 1 cold video(s), 2 MB each
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9043968- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13565952- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=21168128- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=27295744- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=42500096- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=80936960- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=127041536- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=168263680- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=191463424- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=194347008- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8290304- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=13041664- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=13205504- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=26279936- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=27295744- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=38010880- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=54198272- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=69107712- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=85032960- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=99516416- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=115146752- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=131432448- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=142540800- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=149159936- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=155385856- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=164134912- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=218759168- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=308117504- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=351272960- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=395542528- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=397508608- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=3768320- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=72843264- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=134840320- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9011200- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13303808- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=23724032- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=183140352- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=296484864- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8159232- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=12779520- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=13303808- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9338880- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13565952- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=400785408- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8355840- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=12976128- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=13500416- state=authorizationStateReady
+TDLib authorization state: authorizationStateClosing
+TDLib authorization state: authorizationStateClosed
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+TDLib authorization state: authorizationStateClosing
+TDLib authorization state: authorizationStateClosed
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8159232- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=12582912- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=13107200- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=3899392- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=8290304- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=20480000- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=27426816- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=47742976- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=54853632- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=70975488- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=83918848- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=90439680- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=94732288- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=97419264- state=authorizationStateReady

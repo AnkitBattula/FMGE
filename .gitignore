@@ -1,0 +1,11 @@
+﻿# Keep deployment credentials out of Git and ZIP archives.
+.env
+node_modules/
+data/
+
+telegram-web/.env
+*.zip
+
+__cgauth_probe.cjs
+.claude/
+
