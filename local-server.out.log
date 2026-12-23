@@ -1,0 +1,109 @@
+FMGE Telegram API listening on port 3000 (boot dd41cae13538ed0189ea8388, persistence: key-value=false postgres=false)
+[persist] No saved Telegram session found; a fresh sign-in may be required.
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+Video GET msg=50331648 range=bytes=17825792- state=authorizationStateReady
+Download window started for file 1247: offset=17825792, limit=8388608, priority=32
+Video GET msg=50331648 range=bytes=102989824- state=authorizationStateReady
+Download window started for file 1247: offset=102989824, limit=8388608, priority=32
+Video GET msg=47185920 range=bytes=0-1048575 state=authorizationStateReady
+Download window started for file 1259: offset=0, limit=8272370, priority=32
+Video head prefetch queued for 3 cold video(s), 36 MB total (MP4 index + startup data)
+Video GET msg=45088768 range=bytes=0-1048575 state=authorizationStateReady
+Download window started for file 1261: offset=0, limit=20441194, priority=32
+Video GET msg=48234496 range=bytes=0-1048575 state=authorizationStateReady
+Download window started for file 1257: offset=0, limit=8680658, priority=32
+Video GET msg=50331648 range=bytes=0-1048575 state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=3899392- state=authorizationStateReady
+Download window started for file 1257: offset=8680658, limit=8388608, priority=32
+Video GET msg=48234496 range=bytes=8585216- state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0-25165823 state=authorizationStateReady
+Download window started for file 1259: offset=8323072, limit=8388608, priority=32
+Video GET msg=48234496 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9043968- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13271040- state=authorizationStateReady
+Download window started for file 1261: offset=20441194, limit=8388608, priority=32
+Video GET msg=47185920 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=47185920 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=45088768 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=48234496 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0-25165823 state=authorizationStateReady
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Download window started for file 1247: offset=0, limit=8388608, priority=32
+Download window started for file 1247: offset=8388608, limit=8388608, priority=32
+Download window started for file 1247: offset=16777216, limit=8388608, priority=32
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Download window started for file 1257: offset=0, limit=8388608, priority=32
+Download window started for file 1257: offset=8388608, limit=8388608, priority=32
+Video GET msg=47185920 range=bytes=0- state=authorizationStateReady
+Download window started for file 1259: offset=0, limit=8388608, priority=32
+Download window started for file 1259: offset=8388608, limit=8388608, priority=32
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Download window started for file 1261: offset=0, limit=8388608, priority=32
+Download window started for file 1261: offset=8388608, limit=8388608, priority=32
+Download window started for file 1261: offset=16777216, limit=8388608, priority=32
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=3473408- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=8814592- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13107200- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=31850496- state=authorizationStateReady
+Download window started for file 1261: offset=31850496, limit=8388608, priority=32
+Video GET msg=45088768 range=bytes=54001664- state=authorizationStateReady
+Download window started for file 1261: offset=54001664, limit=8388608, priority=32
+Video GET msg=45088768 range=bytes=59834368- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=60358656- state=authorizationStateReady
+Download window started for file 1261: offset=62390272, limit=8388608, priority=32
+TDLib authorization state: authorizationStateClosing
+TDLib authorization state: authorizationStateClosed
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+TDLib authorization state: authorizationStateClosing
+TDLib authorization state: authorizationStateClosed
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=1015808- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=5242880- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8126464- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=12419072- state=authorizationStateReady
+Released cached video 1247 after 304s idle.
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=3964928- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=8257536- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=52199424- state=authorizationStateReady
+Download window started for file 1257: offset=52199424, limit=8388608, priority=32
+Released cached video 1259 after 314s idle.
+Video head prefetch queued for 1 cold video(s), 8 MB total (MP4 index + startup data)
+Released cached video 1261 after 313s idle.
+Video head prefetch queued for 1 cold video(s), 19 MB total (MP4 index + startup data)
+Video GET msg=50331648 range=bytes=0- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=5242880- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=8159232- state=authorizationStateReady
+Video GET msg=50331648 range=bytes=12386304- state=authorizationStateReady
+Download window started for file 1253: offset=24700810, limit=8388608, priority=32
+Video GET msg=48234496 range=bytes=0- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=3899392- state=authorizationStateReady
+Video GET msg=48234496 range=bytes=8257536- state=authorizationStateReady
+Download window started for file 1257: offset=16646144, limit=8388608, priority=32
+Video GET msg=45088768 range=bytes=0- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=4194304- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=9011200- state=authorizationStateReady
+Video GET msg=45088768 range=bytes=13303808- state=authorizationStateReady
+Download window started for file 1261: offset=20441194, limit=8388608, priority=32
+TDLib authorization state: authorizationStateClosing
+TDLib authorization state: authorizationStateClosed
+TDLib authorization state: authorizationStateWaitTdlibParameters
+TDLib authorization state: authorizationStateReady
+Could not get initial auth state, will rely on updates
+Video head prefetch queued for 2 cold video(s), 25 MB total (MP4 index + startup data)

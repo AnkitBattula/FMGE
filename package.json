@@ -1,0 +1,21 @@
+{
+  "name": "fmge-telegram-web-login",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Custom Telegram-style web login for FMGE Video Library",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.23.1",
+    "prebuilt-tdlib": "^0.1008072.0",
+    "redis": "^6.4.0",
+    "tdl": "^8.1.0"
+  },
+  "allowScripts": {
+    "tdl@8.1.0": true
+  }
+}
