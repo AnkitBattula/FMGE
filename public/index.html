@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en" data-mode="light" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F1F1F3">
+  <title>FMGE Video Library</title>
+  <script>
+    (function () {
+      try {
+        var savedMode = localStorage.getItem('fmge-theme');
+        var mode = savedMode === 'dark' || savedMode === 'light' ? savedMode : 'light';
+        var el = document.documentElement;
+        el.setAttribute('data-mode', mode);
+        el.setAttribute('data-theme', mode);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', mode === 'dark' ? '#0A0A0C' : '#F1F1F3');
+      } catch (e) {
+        document.documentElement.setAttribute('data-mode', 'light');
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261225r">
+  <link rel="stylesheet" href="library.css?v=20261225r">
+</head>
+<body class="app-body">
+  <main class="app-shell">
+    <!-- Auth Gate (Exact Reference Design — Background Untouched) -->
+    <section class="auth-stage" id="login-card" aria-labelledby="login-title">
+      <!-- Ambient Animated Background (Login Page Only) -->
+      <div class="bg-scene" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="bg-grid"></div>
+        <div class="bg-shimmer"></div>
+
+        <!-- Live Animated ECG Heartbeat Line -->
+        <svg class="bg-ecg" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none">
+          <path
+            d="M0 70 L210 70 L235 70 L252 46 L270 96 L290 16 L310 108 L330 58 L348 70 L660 70 L685 70 L702 50 L720 92 L738 22 L758 104 L778 60 L795 70 L1110 70 L1135 70 L1152 46 L1170 96 L1190 18 L1210 108 L1230 58 L1248 70 L1440 70"
+            stroke="var(--si-ecg-base)"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            class="ecg-pulse"
+            d="M0 70 L210 70 L235 70 L252 46 L270 96 L290 16 L310 108 L330 58 L348 70 L660 70 L685 70 L702 50 L720 92 L738 22 L758 104 L778 60 L795 70 L1110 70 L1135 70 L1152 46 L1170 96 L1190 18 L1210 108 L1230 58 L1248 70 L1440 70"
+            stroke="var(--si-ecg-pulse)"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <!-- Rising / Floating Subtle Medical Particles -->
+        <div class="particles">
+          <svg class="pt" style="left:6%; --dur:21s; --delay:-2s" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg>
+          <svg class="pt muted" style="left:14%; --dur:26s; --delay:-11s" width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="5"/></svg>
+          <svg class="pt" style="left:24%; --dur:19s; --delay:-5s" width="6" height="6" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="4"/></svg>
+          <svg class="pt muted" style="left:33%; --dur:24s; --delay:-16s" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg>
+          <svg class="pt" style="left:45%; --dur:22s; --delay:-8s" width="8" height="8" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="4"/></svg>
+          <svg class="pt muted" style="left:56%; --dur:28s; --delay:-3s" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg>
+          <svg class="pt" style="left:64%; --dur:20s; --delay:-14s" width="7" height="7" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="4"/></svg>
+          <svg class="pt muted" style="left:72%; --dur:25s; --delay:-7s" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="5"/></svg>
+          <svg class="pt" style="left:81%; --dur:18s; --delay:-12s" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg>
+          <svg class="pt muted" style="left:89%; --dur:23s; --delay:-1s" width="8" height="8" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="4"/></svg>
+          <svg class="pt" style="left:94%; --dur:27s; --delay:-19s" width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="5"/></svg>
+          <svg class="pt muted" style="left:39%; --dur:29s; --delay:-20s" width="6" height="6" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="4"/></svg>
+        </div>
+      </div>
+
+      <!-- Page Shell -->
+      <div class="signin-shell">
+        <!-- Minimal Top Bar -->
+        <header class="signin-top-bar">
+          <a href="#login-card" class="signin-brand">
+            <span class="signin-brand-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+                <path d="M12 5v14M5 12h14"/>
+              </svg>
+            </span>
+            <span>FMGE Video Library</span>
+          </a>
+
+          <!-- Animated Sliding Pill Light / Dark Toggle -->
+          <div class="signin-theme-toggle" role="group" aria-label="Theme">
+            <span class="signin-theme-thumb" aria-hidden="true"></span>
+            <button type="button" class="signin-theme-btn" data-set-theme="light" aria-label="Light mode" aria-pressed="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+              </svg>
+            </button>
+            <button type="button" class="signin-theme-btn" data-set-theme="dark" aria-label="Dark mode" aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <!-- Main 2-Column Stage -->
+        <div class="signin-main-grid">
+          <!-- Left Column: Studio-Grade Editorial Doctor Illustration -->
+          <div class="hero-col" aria-hidden="true">
+            <svg class="doctor-svg" viewBox="24 52 570 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="haloGrad" cx="50%" cy="48%" r="50%">
+                  <stop offset="0%" stop-color="var(--si-halo-core)" />
+                  <stop offset="58%" stop-color="var(--si-halo-mid)" />
+                  <stop offset="100%" stop-color="transparent" />
+                </radialGradient>
+                <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="var(--si-skin-1)" />
+                  <stop offset="100%" stop-color="var(--si-skin-2)" />
+                </linearGradient>
+                <linearGradient id="scrubGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="var(--si-scrub-1)" />
+                  <stop offset="100%" stop-color="var(--si-scrub-2)" />
+                </linearGradient>
+                <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="var(--si-metal-light)" />
+                  <stop offset="100%" stop-color="var(--si-metal-dark)" />
+                </linearGradient>
+                <clipPath id="waistClip">
+                  <rect x="60" y="20" width="520" height="516" rx="0" />
+                </clipPath>
+              </defs>
+
+              <circle cx="320" cy="300" r="268" fill="url(#haloGrad)" />
+
+              <g class="anim-orbit-outer">
+                <circle cx="320" cy="300" r="236" stroke="var(--si-halo-ring)" stroke-width="1.35" stroke-dasharray="6 10" />
+                <circle cx="320" cy="64" r="4.5" fill="var(--si-accent-bright)" />
+                <circle cx="556" cy="300" r="3.5" fill="var(--si-accent)" />
+                <circle cx="84" cy="300" r="4" fill="var(--si-accent-bright)" opacity="0.8" />
+              </g>
+
+              <g class="anim-orbit-inner">
+                <circle cx="320" cy="300" r="192" stroke="var(--si-halo-ring-inner)" stroke-width="1" stroke-dasharray="90 50 40 60" />
+              </g>
+
+              <ellipse cx="320" cy="542" rx="188" ry="13" fill="var(--si-ground-shadow)" />
+              <line x1="120" y1="536" x2="520" y2="536" stroke="var(--si-coat-stroke)" stroke-width="1" opacity="0.35" stroke-linecap="round" />
+
+              <!-- Top-left: Glassmorphic Vitals Card -->
+              <g transform="translate(38 112)">
+                <g class="anim-bob-a">
+                  <rect x="0" y="0" width="112" height="68" rx="14" fill="var(--si-float-card-bg)" stroke="var(--si-float-card-border)" stroke-width="1.25" style="filter: drop-shadow(0 12px 24px var(--si-float-shadow));" />
+                  <circle cx="18" cy="18" r="4" fill="var(--si-accent-bright)" />
+                  <rect x="28" y="15" width="44" height="6" rx="3" fill="var(--si-tablet-line)" opacity="0.65" />
+                  <path d="M14 44 H32 L38 30 L46 54 L54 24 L62 48 L68 44 H98" stroke="var(--si-ecg-base)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path class="anim-mini-ecg" d="M14 44 H32 L38 30 L46 54 L54 24 L62 48 L68 44 H98" stroke="var(--si-accent-bright)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+              </g>
+
+              <!-- Top-right: Medical Cross Shield Badge -->
+              <g transform="translate(496 102)">
+                <g class="anim-bob-b">
+                  <rect x="0" y="0" width="66" height="66" rx="18" fill="var(--si-float-card-bg)" stroke="var(--si-float-card-border)" stroke-width="1.25" style="filter: drop-shadow(0 12px 24px var(--si-float-shadow));" />
+                  <path d="M33 14 L50 21 V35 C50 46 42.5 52 33 55 C23.5 52 16 46 16 35 V21 Z" fill="var(--si-accent-soft)" stroke="var(--si-accent-bright)" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M33 26 V42 M25 34 H41" stroke="var(--si-accent-bright)" stroke-width="3" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- Mid-left: Tilted Two-Tone Capsule Pill -->
+              <g transform="translate(48 292) rotate(-26)">
+                <g class="anim-bob-c">
+                  <rect x="0" y="0" width="58" height="28" rx="14" fill="var(--si-pill-white)" stroke="var(--si-float-card-border)" stroke-width="1.2" style="filter: drop-shadow(0 10px 20px var(--si-float-shadow));" />
+                  <path d="M29 0 H44 A14 14 0 0 1 44 28 H29 Z" fill="var(--si-accent-bright)" />
+                  <rect x="10" y="6" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.55" />
+                  <rect x="34" y="6" width="12" height="4" rx="2" fill="#FFFFFF" opacity="0.45" />
+                </g>
+              </g>
+
+              <!-- Mid-right: Floating Heart with Gentle Pulse -->
+              <g transform="translate(504 272)">
+                <g class="anim-bob-d">
+                  <circle cx="30" cy="30" r="28" fill="var(--si-float-card-bg)" stroke="var(--si-float-card-border)" stroke-width="1.25" style="filter: drop-shadow(0 12px 22px var(--si-float-shadow));" />
+                  <path class="anim-heart" d="M30 43.5 C30 43.5 16 34.8 16 25.2 C16 20.6 19.6 17.5 23.6 17.5 C26.6 17.5 28.9 19.2 30 21.4 C31.1 19.2 33.4 17.5 36.4 17.5 C40.4 17.5 44 20.6 44 25.2 C44 34.8 30 43.5 30 43.5 Z" fill="var(--si-heart-fill)" />
+                </g>
+              </g>
+
+              <!-- Bottom-left: Minimal 3-Node Molecule Cluster -->
+              <g transform="translate(58 424)">
+                <g class="anim-bob-e">
+                  <line x1="20" y1="28" x2="48" y2="12" stroke="var(--si-accent-bright)" stroke-width="2" opacity="0.6" />
+                  <line x1="20" y1="28" x2="46" y2="48" stroke="var(--si-accent-bright)" stroke-width="2" opacity="0.6" />
+                  <circle cx="20" cy="28" r="9.5" fill="var(--si-float-card-bg)" stroke="var(--si-accent-bright)" stroke-width="2" />
+                  <circle cx="48" cy="12" r="6.5" fill="var(--si-accent-bright)" opacity="0.85" />
+                  <circle cx="46" cy="48" r="7.5" fill="var(--si-float-card-bg)" stroke="var(--si-accent)" stroke-width="2" />
+                </g>
+              </g>
+
+              <!-- Outer crisp + sparks -->
+              <g stroke="var(--si-spark-color)" stroke-width="2.2" stroke-linecap="round" opacity="0.7">
+                <path d="M180 86 V100 M173 93 H187" />
+                <path d="M460 72 V84 M454 78 H466" />
+                <path d="M542 406 V418 M536 412 H548" />
+                <path d="M128 232 V242 M123 237 H133" />
+              </g>
+
+              <!-- Doctor Figure -->
+              <g clip-path="url(#waistClip)">
+                <g class="anim-doctor">
+                  <path d="M254 162 C248 118 274 86 322 86 C366 86 392 114 388 158 C384 186 368 202 350 206 L282 206 C264 200 256 184 254 162 Z" fill="var(--si-hair-dark)" />
+
+                  <path d="M294 218 H346 V282 C346 290 294 290 294 282 Z" fill="url(#skinGrad)" />
+                  <path d="M294 226 C308 242 332 242 346 226 L346 238 C332 252 308 252 294 238 Z" fill="var(--si-skin-shadow)" opacity="0.58" />
+
+                  <path d="M252 260 H388 L402 538 H238 Z" fill="url(#scrubGrad)" />
+                  <path d="M292 256 L320 318 L348 256" stroke="var(--si-scrub-seam)" stroke-width="2" fill="none" stroke-linejoin="round" />
+
+                  <path d="M274 256 C228 264 196 294 182 354 L166 448 C162 468 176 482 194 480 L234 474 L234 540 H406 L406 474 L446 480 C464 482 478 468 474 448 L458 354 C444 294 412 264 366 256 L346 256 L320 356 L294 256 Z" fill="var(--si-coat-base)" stroke="var(--si-coat-stroke)" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M366 256 C412 264 444 294 458 354 L474 448 C478 468 464 482 446 480 L406 474 L406 540 H366 L360 368 Z" fill="var(--si-coat-shade-1)" opacity="0.55" />
+                  <path d="M214 358 C206 392 204 432 212 474 L238 472 L238 380 Z" fill="var(--si-coat-shade-2)" opacity="0.5" />
+                  <path d="M426 358 C434 392 436 432 428 474 L402 472 L402 380 Z" fill="var(--si-coat-shade-2)" opacity="0.5" />
+
+                  <path d="M274 257 C236 264 206 290 190 340" stroke="var(--si-coat-rim)" stroke-width="2.4" stroke-linecap="round" opacity="0.7" />
+                  <path d="M366 257 C404 264 434 290 450 340" stroke="var(--si-coat-rim)" stroke-width="2.4" stroke-linecap="round" opacity="0.7" />
+
+                  <path d="M294 256 L320 356 L298 378 L272 324 L286 308 L266 290 Z" fill="var(--si-coat-shade-1)" opacity="0.45" transform="translate(3,4)" />
+                  <path d="M346 256 L320 356 L342 378 L368 324 L354 308 L374 290 Z" fill="var(--si-coat-shade-1)" opacity="0.45" transform="translate(-3,4)" />
+                  <path d="M294 256 L320 356 L292 368 L262 308 L278 294 L258 278 Z" fill="var(--si-coat-base)" stroke="var(--si-coat-stroke)" stroke-width="1.5" stroke-linejoin="round" />
+                  <path d="M346 256 L320 356 L348 368 L378 308 L362 294 L382 278 Z" fill="var(--si-coat-base)" stroke="var(--si-coat-stroke)" stroke-width="1.5" stroke-linejoin="round" />
+
+                  <g transform="translate(358 342)">
+                    <rect x="8" y="-14" width="5" height="22" rx="2.5" fill="url(#metalGrad)" />
+                    <rect x="9.5" y="-18" width="2" height="5" rx="1" fill="var(--si-accent-bright)" />
+                    <rect x="0" y="2" width="46" height="44" rx="4" fill="var(--si-coat-base)" stroke="var(--si-coat-stroke)" stroke-width="1.4" />
+                    <line x1="0" y1="12" x2="46" y2="12" stroke="var(--si-coat-stroke)" stroke-width="1.2" opacity="0.7" />
+                    <rect x="22" y="-6" width="16" height="10" rx="2.5" fill="var(--si-accent-bright)" opacity="0.9" />
+                  </g>
+
+                  <path d="M282 256 C294 242 346 242 358 256" stroke="var(--si-steth-tube)" stroke-width="9" stroke-linecap="round" fill="none" />
+                  <path d="M282 256 C262 290 256 334 266 378" stroke="var(--si-steth-tube)" stroke-width="8.5" stroke-linecap="round" fill="none" />
+                  <path d="M282 256 C262 290 256 334 266 378" stroke="var(--si-steth-highlight)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.65" />
+                  <g transform="translate(268 386)">
+                    <circle cx="0" cy="0" r="19" fill="url(#metalGrad)" stroke="var(--si-steth-tube)" stroke-width="1.8" />
+                    <circle cx="0" cy="0" r="12.5" fill="var(--si-coat-base)" stroke="var(--si-metal-dark)" stroke-width="1.2" />
+                    <circle cx="0" cy="0" r="6" fill="var(--si-accent-bright)" />
+                    <circle cx="0" cy="0" r="2.2" fill="#FFFFFF" opacity="0.85" />
+                  </g>
+
+                  <path d="M358 256 C378 290 384 328 378 362" stroke="var(--si-steth-tube)" stroke-width="8.5" stroke-linecap="round" fill="none" />
+                  <path d="M358 256 C378 290 384 328 378 362" stroke="var(--si-steth-highlight)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.65" />
+                  <path d="M378 362 L366 392 M378 362 L390 392" stroke="url(#metalGrad)" stroke-width="4" stroke-linecap="round" />
+                  <circle cx="378" cy="362" r="5" fill="url(#metalGrad)" />
+                  <circle cx="366" cy="394" r="4.5" fill="var(--si-accent-bright)" />
+                  <circle cx="390" cy="394" r="4.5" fill="var(--si-accent-bright)" />
+
+                  <ellipse cx="268" cy="176" rx="10" ry="15" fill="url(#skinGrad)" stroke="var(--si-skin-shadow)" stroke-width="1.2" />
+                  <ellipse cx="372" cy="176" rx="10" ry="15" fill="url(#skinGrad)" stroke="var(--si-skin-shadow)" stroke-width="1.2" />
+                  <path d="M270 156 C270 118 292 100 320 100 C348 100 370 118 370 156 C370 202 346 232 320 232 C294 232 270 202 270 156 Z" fill="url(#skinGrad)" stroke="var(--si-skin-shadow)" stroke-width="1.2" />
+                  <ellipse cx="290" cy="192" rx="12" ry="7" fill="var(--si-cheek)" />
+                  <ellipse cx="350" cy="192" rx="12" ry="7" fill="var(--si-cheek)" />
+
+                  <path d="M286 156 C294 150 304 151 310 155" stroke="var(--si-hair-base)" stroke-width="3" stroke-linecap="round" fill="none" />
+                  <path d="M330 155 C336 151 346 150 354 156" stroke="var(--si-hair-base)" stroke-width="3" stroke-linecap="round" fill="none" />
+
+                  <circle cx="298" cy="172" r="4.4" fill="var(--si-eye-color)" />
+                  <circle cx="299.6" cy="170.4" r="1.4" fill="#FFFFFF" />
+                  <circle cx="342" cy="172" r="4.4" fill="var(--si-eye-color)" />
+                  <circle cx="343.6" cy="170.4" r="1.4" fill="#FFFFFF" />
+
+                  <path d="M320 174 C318 184 316 190 320 192 C323 193 326 192 327 190" stroke="var(--si-skin-shadow)" stroke-width="2" stroke-linecap="round" fill="none" />
+                  <path d="M308 205 C315 212 325 212 332 205" stroke="var(--si-hair-base)" stroke-width="2.2" stroke-linecap="round" fill="none" />
+
+                  <g stroke="var(--si-glasses-frame)" stroke-width="2.6" fill="none">
+                    <rect x="279" y="159" width="36" height="27" rx="9" fill="var(--si-glasses-lens)" />
+                    <rect x="325" y="159" width="36" height="27" rx="9" fill="var(--si-glasses-lens)" />
+                    <path d="M315 170 C318 167 322 167 325 170" />
+                    <line x1="279" y1="169" x2="269" y2="168" />
+                    <line x1="361" y1="169" x2="371" y2="168" />
+                  </g>
+                  <g class="anim-glint" fill="#FFFFFF">
+                    <polygon points="286,162 294,162 286,183 282,183" />
+                    <polygon points="332,162 340,162 332,183 328,183" />
+                  </g>
+
+                  <path d="M266 154 C264 114 286 88 326 88 C362 88 386 112 380 152 C372 134 358 124 338 122 C314 120 294 128 282 142 C276 148 271 154 266 154 Z" fill="var(--si-hair-base)" />
+                  <path d="M286 106 C306 94 338 92 362 106" stroke="var(--si-hair-highlight)" stroke-width="4" stroke-linecap="round" fill="none" />
+                  <path d="M298 118 C316 108 338 108 354 116" stroke="var(--si-hair-highlight)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.85" />
+
+                  <g transform="translate(232 396) rotate(-5)">
+                    <rect x="0" y="10" width="166" height="142" rx="16" fill="var(--si-tablet-body)" stroke="var(--si-tablet-border)" stroke-width="2" />
+                    <rect x="10" y="22" width="146" height="118" rx="10" fill="var(--si-tablet-screen)" />
+                    <rect x="54" y="0" width="58" height="22" rx="7" fill="url(#metalGrad)" stroke="var(--si-tablet-border)" stroke-width="1.2" />
+                    <circle cx="83" cy="11" r="3" fill="var(--si-accent-bright)" />
+                    <circle cx="28" cy="42" r="9" fill="var(--si-accent-soft)" />
+                    <path d="M24 42 L27 45 L32 39" stroke="var(--si-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <rect x="44" y="37" width="66" height="6" rx="3" fill="var(--si-tablet-line)" />
+                    <rect x="44" y="47" width="42" height="4" rx="2" fill="var(--si-tablet-line-soft)" />
+                    <rect x="20" y="62" width="126" height="32" rx="7" fill="var(--si-accent-soft)" />
+                    <path d="M28 80 H46 L52 70 L58 88 L64 66 L70 84 L76 80 H138" stroke="var(--si-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <rect x="20" y="106" width="84" height="6" rx="3" fill="var(--si-tablet-line)" />
+                    <rect x="20" y="118" width="118" height="5" rx="2.5" fill="var(--si-tablet-line-soft)" />
+                  </g>
+
+                  <path d="M180 434 L224 452 L218 486 L176 472 Z" fill="var(--si-coat-base)" stroke="var(--si-coat-stroke)" stroke-width="1.4" stroke-linejoin="round" />
+                  <path d="M460 430 L402 448 L408 482 L464 468 Z" fill="var(--si-coat-base)" stroke="var(--si-coat-stroke)" stroke-width="1.4" stroke-linejoin="round" />
+
+                  <g fill="url(#skinGrad)" stroke="var(--si-skin-shadow)" stroke-width="1.2">
+                    <rect x="218" y="446" width="28" height="12" rx="6" transform="rotate(-5 232 452)" />
+                    <rect x="220" y="458" width="30" height="12" rx="6" transform="rotate(-5 235 464)" />
+                    <rect x="221" y="470" width="27" height="11" rx="5.5" transform="rotate(-5 234 475)" />
+                  </g>
+
+                  <g transform="translate(382 430)">
+                    <rect x="-12" y="-12" width="6" height="44" rx="3" transform="rotate(28 0 0)" fill="var(--si-accent-bright)" stroke="var(--si-tablet-border)" stroke-width="0.9" />
+                    <g fill="url(#skinGrad)" stroke="var(--si-skin-shadow)" stroke-width="1.2">
+                      <rect x="-6" y="12" width="28" height="12" rx="6" transform="rotate(-5 8 18)" />
+                      <rect x="-8" y="24" width="30" height="12" rx="6" transform="rotate(-5 7 30)" />
+                      <rect x="-5" y="36" width="27" height="11" rx="5.5" transform="rotate(-5 8 41)" />
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Right Column: Minimal Frosted Glass Login Card -->
+          <div class="auth-col">
+            <div class="auth-card">
+              <div class="stepper" id="auth-stepper" aria-label="Authentication steps">
+                <div class="step-item active" data-step-group="verification">
+                  <span class="step-num">1</span>
+                  <span>Verification</span>
+                </div>
+                <div class="step-line" aria-hidden="true">
+                  <div class="step-line-fill" id="step-line-fill"></div>
+                </div>
+                <div class="step-item" data-step-group="license">
+                  <span class="step-num">2</span>
+                  <span>Access key</span>
+                </div>
+              </div>
+
+              <h1 class="signin-heading" id="login-title">Enter verification code</h1>
+              <p class="auth-copy" id="login-copy">Requesting a one-time code for your account.</p>
+
+              <form id="login-form" class="auth-form" novalidate>
+                <label class="field-label" for="phone">Verification code</label>
+                <div class="input-group">
+                  <input class="field-input" id="phone" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Enter verification code" required spellcheck="false">
+                  <button class="input-action" id="toggle-secret" type="button" aria-label="Show password" aria-pressed="false" hidden>
+                    <svg class="icon-eye" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
+                      <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m2 2 20 20"/>
+                      <path d="M10.58 10.58a2 2 0 0 0 2.83 2.83"/>
+                      <path d="M9.88 4.24A10.94 10.94 0 0 1 12 4c6.5 0 10 8 10 8a17.6 17.6 0 0 1-2.16 3.19"/>
+                      <path d="M6.61 6.61A17.7 17.7 0 0 0 2 12s3.5 8 10 8a10.9 10.9 0 0 0 5.39-1.61"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <p class="signin-error" id="login-error" role="alert" hidden></p>
+
+                <button class="signin-btn-primary" id="submit" type="submit">
+                  <span class="btn-spinner" aria-hidden="true" hidden></span>
+                  <span class="btn-label">Verify code</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+              </form>
+
+              <div class="auth-secondary" id="auth-secondary"></div>
+
+              <p class="auth-notice login-notice" aria-live="polite">Your access key is verified securely.</p>
+
+              <div class="signin-card-footer">Protected session · FMGE Video Library</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authenticated Library Shell -->
+    <section class="library-shell" id="library-card" hidden>
+      <!-- Minimal Elegant Animated Background (Main Library Only) -->
+      <div class="lib-bg-scene" aria-hidden="true">
+        <div class="lib-wash lib-wash-1"></div>
+        <div class="lib-wash lib-wash-2"></div>
+        <div class="lib-wash lib-wash-3"></div>
+        <div class="lib-dot-field"></div>
+      </div>
+
+      <!-- Mobile Drawer Backdrop -->
+      <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+      <!-- Left Sidebar (260px fixed desktop / drawer < 960px) -->
+      <aside class="subject-sidebar" id="subject-sidebar" aria-label="Subjects navigation">
+        <div class="sidebar-brand-row">
+          <a class="academy-brand" href="#library-card" id="brandReset" aria-label="FMGE Video Library">
+            <span class="brand-emblem" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M5 12h14"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>FMGE</strong>
+              <span>Video Library</span>
+            </span>
+          </a>
+          <button class="sidebar-close-btn" id="sidebar-close" type="button" aria-label="Close sidebar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="sidebar-search-wrap">
+          <label class="sidebar-search" for="subject-search">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
+            </svg>
+            <input id="subject-search" type="search" placeholder="Filter subjects..." autocomplete="off">
+            <button class="subject-search-clear" id="subject-search-clear" type="button" aria-label="Clear subject filter" hidden>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+          </label>
+        </div>
+
+        <div class="sidebar-section-label">
+          <span>Subjects</span>
+          <span class="topic-count-pill" id="subject-count-pill">0</span>
+        </div>
+
+        <nav class="topic-list" id="topic-list" aria-label="Browse video lessons by subject"></nav>
+
+        <div class="sidebar-status-footer">
+          <span class="status-dot-indicator" id="connection-status" role="status" aria-live="polite" title="Connected" aria-label="Connected">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-text sr-only">Connected</span>
+          </span>
+        </div>
+      </aside>
+
+      <!-- Right Workspace -->
+      <div class="library-body">
+        <!-- Sticky Top Header (64px frosted backdrop) -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="sidebar-toggle-btn" id="sidebar-toggle" type="button" aria-label="Open subjects menu" aria-expanded="false" aria-controls="subject-sidebar">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+
+            <label class="search-field" for="library-search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
+              </svg>
+              <input id="library-search" type="search" placeholder="Search lectures or topics..." autocomplete="off">
+              <div class="search-right">
+                <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </button>
+                <kbd class="keycap" id="search-kbd" aria-hidden="true">/</kbd>
+              </div>
+            </label>
+          </div>
+
+          <div class="topbar-actions">
+            <!-- From Uiverse.io by JustCode14 - https://uiverse.io/JustCode14/red-dingo-61 -->
+            <label class="sky-theme-switch" title="Switch color theme">
+              <input id="theme-switch-main" type="checkbox" role="switch" data-theme-toggle checked aria-label="Switch to dark mode" />
+              <span class="sky-theme-slider" aria-hidden="true">
+                <span class="sky-theme-star sky-theme-star-1"></span>
+                <span class="sky-theme-star sky-theme-star-2"></span>
+                <span class="sky-theme-star sky-theme-star-3"></span>
+                <svg viewBox="0 0 16 16" class="sky-theme-cloud sky-theme-cloud-1">
+                  <path
+                    transform="matrix(.77976 0 0 .78395-299.99-418.63)"
+                    fill="#fff"
+                    d="m391.84 540.91c-.421-.329-.949-.524-1.523-.524-1.351 0-2.451 1.084-2.485 2.435-1.395.526-2.388 1.88-2.388 3.466 0 1.874 1.385 3.423 3.182 3.667v.034h12.73v-.006c1.775-.104 3.182-1.584 3.182-3.395 0-1.747-1.309-3.186-2.994-3.379.007-.106.011-.214.011-.322 0-2.707-2.271-4.901-5.072-4.901-2.073 0-3.856 1.202-4.643 2.925"
+                  ></path>
+                </svg>
+              </span>
+            </label>
+
+            <button class="btn btn--secondary btn--sm" id="refresh-library" type="button" aria-label="Refresh library" title="Refresh library">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/>
+              </svg>
+              <span class="btn-label">Refresh</span>
+            </button>
+
+            <button class="btn btn--ghost btn--sm" id="logout" type="button" aria-label="Sign out" title="Sign out">
+              <svg width="14.5" height="14.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>
+              </svg>
+              <span class="btn-label">Sign out</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <div class="workspace-main">
+          <!-- Page Title Row -->
+          <div class="page-head-row">
+            <div class="page-head-copy">
+              <h1 id="current-subject-title">All subjects</h1>
+              <p class="page-meta" id="lesson-subtitle" aria-live="polite">0 lectures · 0m total</p>
+            </div>
+
+            <div class="toolbar-controls">
+              <div class="sort-wrap" id="sort-wrap">
+                <button class="sort-btn" id="sort-btn" type="button" aria-haspopup="menu" aria-controls="sort-menu" aria-expanded="false" aria-label="Sort lectures">
+                  <span id="sort-label">Default</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="sort-menu" id="sort-menu" role="menu" hidden>
+                  <button class="sort-option is-active" type="button" role="menuitemradio" aria-checked="true" data-sort="default">Default</button>
+                  <button class="sort-option" type="button" role="menuitemradio" aria-checked="false" data-sort="title-asc">Title A–Z</button>
+                  <button class="sort-option" type="button" role="menuitemradio" aria-checked="false" data-sort="duration-desc">Duration: Longest</button>
+                  <button class="sort-option" type="button" role="menuitemradio" aria-checked="false" data-sort="duration-asc">Duration: Shortest</button>
+                </div>
+              </div>
+
+              <div class="view-switch" role="group" aria-label="View layout">
+                <button class="view-btn is-active" type="button" data-view="grid" aria-label="Grid view" aria-pressed="true" title="Grid view">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                </button>
+                <button class="view-btn" type="button" data-view="list" aria-label="List view" aria-pressed="false" title="List view">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subtle Session Type Filter Pills -->
+          <div class="type-chip-group" id="type-filter-group" role="tablist" aria-label="Filter by session type"></div>
+
+          <p class="alert alert--error library-error" id="library-error" role="alert" hidden></p>
+
+          <!-- Lectures Grid / List / Empty State -->
+          <div class="lesson-grid" id="lesson-grid" aria-live="polite">
+            <div class="skeleton-grid" aria-hidden="true">
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Video Theater Modal -->
+  <div class="player-overlay" id="player-overlay" hidden>
+    <section class="player-dialog" id="player-dialog" role="dialog" aria-modal="true" aria-labelledby="player-title">
+      <header class="player-header">
+        <div class="player-heading">
+          <span class="player-status-label badge-lecture" id="player-topic-label">Lecture</span>
+          <h2 id="player-title">Lesson video</h2>
+        </div>
+        <div class="player-header-actions">
+          <div class="player-download-status" id="player-download-status" hidden>
+            <span class="player-download-label">0 / 0 MB</span>
+            <span class="player-download-percent">0%</span>
+            <div class="player-download-track"><span></span></div>
+          </div>
+          <span class="player-esc-hint">Esc to close</span>
+          <button type="button" id="player-close" class="player-close" aria-label="Close player">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="player-body-grid">
+        <div class="player-stage-col">
+          <div class="player-host" id="player-host"></div>
+          <div class="player-detail-strip">
+            <div class="player-detail-copy">
+              <div class="player-filename" id="player-filename"></div>
+              <div class="player-meta-line" id="player-meta-line"></div>
+            </div>
+            <span class="player-watch-pill" id="player-watch-pill">0% watched</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Sign Out Confirmation Modal -->
+  <div class="confirm-overlay" id="signout-modal" hidden role="dialog" aria-modal="true" aria-labelledby="signout-title">
+    <div class="confirm-dialog">
+      <div class="confirm-copy">
+        <h3 id="signout-title">Sign out of FMGE Library?</h3>
+        <p>Your theme and watch progress remain saved in this browser.</p>
+      </div>
+      <div class="confirm-actions">
+        <button id="cancel-signout" type="button" class="btn btn--secondary btn--sm">Cancel</button>
+        <button id="confirm-signout" type="button" class="btn btn--watch btn--sm">Sign out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="config.js?v=20261225r" defer></script>
+  <script src="login.js?v=20261225r" defer></script>
+</body>
+</html>
